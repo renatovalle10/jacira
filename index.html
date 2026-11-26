@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vagas Jacira Chavare – Santa Bárbara d'Oeste e região</title>
+<meta name="description" content="Vagas de emprego em Santa Bárbara d'Oeste, Americana, Nova Odessa e região.">
+<meta name="theme-color" content="#14532d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#14532d; --verde2:#1d7a46; --verde-claro:#e8f3ec; --amarelo:#ffcf5c;
+  --fundo:#f7f5f0; --card:#ffffff; --texto:#1c2421; --suave:#5f6b66; --linha:#e9e6df;
+  --sombra:0 1px 2px rgba(20,40,30,.04),0 6px 20px rgba(20,40,30,.06);
+  --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans","Segoe UI",Roboto,Arial,sans-serif;background:var(--fundo);color:var(--texto);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding-left:28px;padding-right:28px}
+
+/* ---------- topo ---------- */
+header{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,#2a8a55 0%,transparent 60%),linear-gradient(160deg,#14532d 0%,#0f3f23 100%);color:#fff;padding-bottom:110px}
+header::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:rgba(255,207,92,.10)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px;position:relative;z-index:1}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:42px;height:42px;border-radius:13px;background:var(--amarelo);color:var(--verde);display:grid;place-items:center;font-weight:800;font-size:17px;letter-spacing:-.5px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.logo b{display:block;font-size:18px;font-weight:700;letter-spacing:-.2px}
+.logo small{display:block;font-size:12.5px;opacity:.75}
+nav{display:flex;align-items:center;gap:26px;font-size:15px}
+nav a.l{opacity:.85;transition:opacity .15s}nav a.l:hover{opacity:1}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;box-shadow:0 4px 14px rgba(37,211,102,.35);transition:transform .15s}
+.btn-wa:hover{transform:translateY(-1px)}
+.btn-wa svg{width:18px;height:18px}
+.hero{position:relative;z-index:1;padding-top:44px;text-align:center}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:500;margin-bottom:18px}
+.hero h1{font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-1.2px;max-width:720px;margin:0 auto}
+.hero h1 em{font-style:normal;color:var(--amarelo)}
+
+/* ---------- busca ---------- */
+.search{margin-top:-74px;position:relative;z-index:2}
+.box{background:var(--card);border-radius:22px;box-shadow:0 20px 50px rgba(15,50,30,.16);padding:10px;display:flex;align-items:stretch;gap:0;max-width:900px;margin:0 auto}
+.fld{display:flex;align-items:center;gap:10px;padding:8px 16px;flex:1;min-width:0}
+.fld+.fld{border-left:1px solid var(--linha)}
+.fld svg{width:20px;height:20px;color:var(--verde2);flex:none}
+.fld input,.fld select{border:0;outline:0;background:transparent;font:inherit;font-size:15.5px;color:var(--texto);width:100%;padding:10px 0;appearance:none;cursor:pointer}
+.fld input{cursor:text}
+.fld input::placeholder{color:#9aa39f}
+.fld.q{flex:1.7}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.chip{background:var(--card);border:1px solid var(--linha);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;cursor:pointer;transition:all .15s;color:var(--suave)}
+.chip:hover{border-color:var(--verde2);color:var(--verde)}
+.chip.on{background:var(--verde);color:#fff;border-color:var(--verde)}
+
+/* ---------- lista ---------- */
+main.wrap{margin-top:44px;margin-bottom:60px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:20px;gap:12px}
+.head h2{font-size:26px;font-weight:800;letter-spacing:-.5px}
+.head span{color:var(--suave);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border-radius:var(--raio);padding:22px;border:1px solid var(--linha);box-shadow:var(--sombra);display:flex;flex-direction:column;gap:14px;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,60,35,.12);border-color:#cfe3d6}
+.ctop{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;flex:none}
+.when{font-size:12.5px;color:var(--suave);background:#f3f1ec;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.card h3{font-size:18px;font-weight:700;line-height:1.3;letter-spacing:-.2px}
+.meta{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--suave)}
+.meta span{display:flex;align-items:center;gap:8px}
+.meta svg{width:16px;height:16px;flex:none;opacity:.8}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--verde-claro);color:var(--verde)}
+.tag.u{background:#fff0e8;color:#c2410c}
+.tag.n{background:#eef2ff;color:#4338ca}
+.cfoot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:14px;border-top:1px dashed var(--linha)}
+.cfoot .area{font-size:13px;font-weight:600}
+.cfoot .go{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--verde2)}
+.card:hover .go{gap:10px}
+.more{display:block;margin:34px auto 0;background:var(--card);border:1.5px solid var(--verde);color:var(--verde);font:inherit;font-weight:700;border-radius:999px;padding:13px 30px;font-size:15px;cursor:pointer;transition:all .15s}
+.more:hover{background:var(--verde);color:#fff}
+.empty{background:var(--card);border:1px dashed #d8d3c8;border-radius:var(--raio);padding:50px;text-align:center;color:var(--suave);grid-column:1/-1}
+.empty b{display:block;font-size:18px;color:var(--texto);margin-bottom:6px}
+
+/* ---------- rodapé ---------- */
+.cta{background:linear-gradient(135deg,#14532d,#1d7a46);color:#fff;border-radius:24px;padding:34px 38px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:56px}
+.cta h3{font-size:22px;font-weight:800;letter-spacing:-.3px}
+.cta p{opacity:.85;margin-top:4px}
+footer{color:var(--suave);font-size:13.5px;padding:28px 0 40px;border-top:1px solid var(--linha)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- detalhe ---------- */
+.ov{position:fixed;inset:0;background:rgba(14,30,22,.45);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px;z-index:10}
+.ov.open{display:flex;animation:fade .2s}
+.modal{background:var(--card);border-radius:24px;max-width:760px;width:100%;max-height:calc(100vh - 48px);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.25);animation:up .25s}
+.mh{display:flex;gap:16px;align-items:flex-start;padding:26px 28px 18px}
+.mh .ico{width:54px;height:54px;font-size:26px}
+.mh h2{font-size:24px;line-height:1.25;font-weight:800;letter-spacing:-.4px;margin-top:2px}
+.mh .facts{display:flex;gap:16px;flex-wrap:wrap;color:var(--suave);font-size:14px;margin-top:6px}
+.x{margin-left:auto;background:#f3f1ec;border:0;width:38px;height:38px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer;color:var(--suave);flex:none}
+.x:hover{background:#e9e6df}
+.mb{padding:0 28px;overflow:auto}
+.mb .tags{margin-bottom:14px}
+.texto{line-height:1.65;font-size:15px;color:#33403b;padding-bottom:20px}.texto p{white-space:pre-wrap}.texto .sp{height:10px}
+.mf{padding:18px 28px 22px;border-top:1px solid var(--linha);background:#fbfaf7}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts a,.acts button{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 20px;font:inherit;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .15s}
+.acts a:hover,.acts button:hover{transform:translateY(-1px)}
+.acts svg{width:18px;height:18px}
+.a-mail{background:var(--verde);color:#fff}
+.a-wa{background:#25d366;color:#fff}
+.a-share{background:#fff;color:var(--texto);border:1px solid var(--linha)!important;margin-left:auto}
+.hint{margin-top:12px;font-size:13px;color:var(--suave);display:flex;gap:8px;align-items:center}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{transform:translateY(16px);opacity:0}}
+
+/* ---------- responsivo ---------- */
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}nav a.l{display:none}}
+@media(max-width:680px){
+  .wrap{padding-left:18px;padding-right:18px}
+  header{padding-bottom:96px}
+  .logo small{display:none}.logo b{font-size:16px}
+  .btn-wa span{display:none}.btn-wa{padding:10px}
+  .hero{padding-top:24px}.hero h1{font-size:31px;letter-spacing:-.6px}
+  .search{margin-top:-64px}
+  .box{flex-direction:column;border-radius:20px;padding:6px}
+  .fld+.fld{border-left:0;border-top:1px solid var(--linha)}
+  .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-left:-18px;margin-right:-18px;padding:0 18px 4px;scrollbar-width:none}
+  .chip{white-space:nowrap}
+  .grid{grid-template-columns:1fr;gap:14px}
+  .head{flex-direction:column;align-items:flex-start;gap:2px}
+  .cta{flex-direction:column;align-items:flex-start;padding:26px}
+  .ov{padding:0;align-items:flex-end}
+  .modal{border-radius:24px 24px 0 0;max-height:92vh}
+  .mh,.mb,.mf{padding-left:20px;padding-right:20px}
+  .a-share{margin-left:0}
+  .acts a{flex:1;justify-content:center;white-space:nowrap;font-size:14px;padding:13px 12px}
+  .a-share{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 1 8 7 8-7"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap top">
+  <a class="logo" href="./"><div class="mark">JC</div><div><b>Vagas Jacira Chavare</b><small>Santa Bárbara d'Oeste e região</small></div></a>
+  <nav><a class="l" href="#vagas">Vagas</a><a class="l" href="#sobre">Sobre</a>
+   <a class="btn-wa grupo" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Entrar no grupo</span></a></nav>
+ </div>
+ <div class="wrap hero">
+  <div class="kicker" id="kicker">Novas vagas todos os dias</div>
+  <h1>Encontre seu próximo <em>emprego</em> na região</h1>
+ </div>
+</header>
+
+<div class="wrap search">
+ <div class="box">
+  <label class="fld q"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Cargo ou palavra-chave"></label>
+  <label class="fld"><svg><use href="#i-pin"/></svg><select id="cidade"><option value="">Todas as cidades</option></select></label>
+  <label class="fld"><svg><use href="#i-grid"/></svg><select id="area"><option value="">Todas as áreas</option></select></label>
+ </div>
+ <div class="chips" id="chips"></div>
+</div>
+
+<main class="wrap" id="vagas">
+ <div class="head"><h2 id="titulo">Vagas recentes</h2><span id="info"></span></div>
+ <div class="grid" id="grid"></div>
+ <button class="more" id="more">Ver mais vagas</button>
+
+ <div class="cta" id="sobre">
+  <div><h3>Receba as vagas no seu celular</h3><p>Entre no grupo e fique sabendo das oportunidades assim que forem divulgadas.</p></div>
+  <a class="btn-wa grupo" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Entrar no grupo do WhatsApp</a>
+ </div>
+</main>
+
+<footer><div class="wrap">
+ <div>As vagas são de responsabilidade das empresas anunciantes.<br>Nunca pague para participar de processos seletivos.</div>
+ <div>Vagas Jacira Chavare · Santa Bárbara d'Oeste/SP</div>
+</div></footer>
+
+<div class="ov" id="ov"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
+ <div class="mh"><div class="ico" id="mIco"></div><div><h2 id="mTitulo"></h2><div class="facts" id="mFacts"></div></div><button class="x" id="mX" aria-label="Fechar">×</button></div>
+ <div class="mb"><div class="tags" id="mTags"></div><div class="texto" id="mTexto"></div></div>
+ <div class="mf"><div class="acts" id="mActs"></div><div class="hint">💡 Ao se candidatar, informe que você faz parte do Grupo de Vagas da Jacira Chavare.</div></div>
+</div></div>
+
+<script src="vagas.js"></script>
+<script>
+// ===== Configuração =====
+const LINK_GRUPO = "#"; // cole aqui o link de convite do grupo (https://chat.whatsapp.com/...)
+const ORIGEM = "Faço parte do Grupo de Vagas da Jacira Chavare.";
+const POR_PAGINA = 24;
+
+const AREA_ESTILO = {
+  "Indústria":      ["🏭", "#e8f0fb", "#1e4e8c"],
+  "Comércio":       ["🛒", "#fff4dc", "#8a5a00"],
+  "Logística":      ["📦", "#f1ebfb", "#5b3a9a"],
+  "Administrativo": ["💼", "#e6f4f1", "#11665a"],
+  "Alimentação":    ["🍳", "#fdebe7", "#a2412b"],
+  "Serviços gerais":["🧹", "#eaf5e4", "#3f6b1f"],
+  "Saúde":          ["🩺", "#fde9f1", "#9d2a5a"],
+  "Construção":     ["🔧", "#f3efe6", "#6b5320"],
+  "Outros":         ["✨", "#eef0f2", "#4a5560"]
+};
+const estilo = a => AREA_ESTILO[a] || AREA_ESTILO["Outros"];
+
+const $ = id => document.getElementById(id);
+document.querySelectorAll(".grupo").forEach(a => a.href = LINK_GRUPO);
+const V = window.VAGAS || [];
+const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const esc = s => (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const conta = k => V.reduce((m,v)=>(m[v[k]]=(m[v[k]]||0)+1,m),{});
+const icon = id => `<svg><use href="#${id}"/></svg>`;
+
+$("kicker").textContent = `${V.length} vagas abertas na região`;
+const cidades = conta("cidade"), areas = conta("area");
+Object.keys(cidades).sort((a,b)=>cidades[b]-cidades[a]).forEach(c=>$("cidade").add(new Option(`${c} (${cidades[c]})`, c)));
+Object.keys(areas).sort((a,b)=>areas[b]-areas[a]).forEach(a=>$("area").add(new Option(`${a} (${areas[a]})`, a)));
+
+const CHIPS = [["Todas",""],["Santa Bárbara d'Oeste","c:Santa Bárbara d'Oeste"],["Americana","c:Americana"],["Nova Odessa","c:Nova Odessa"],["Sumaré","c:Sumaré"],["Sem experiência","t:Sem experiência"],["Urgente","t:Urgente"]];
+let chip = "", limite = POR_PAGINA;
+$("chips").innerHTML = CHIPS.map(([l,v])=>`<button class="chip${v===""?" on":""}" data-v="${esc(v)}">${esc(l)}</button>`).join("");
+const marcaChip = el => document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on", c===el));
+$("chips").onclick = e => {
+  const el = e.target.closest(".chip"); if(!el) return;
+  chip = el.dataset.v; marcaChip(el);
+  $("cidade").value = chip.startsWith("c:") ? chip.slice(2) : "";
+  limite = POR_PAGINA; render();
+};
+
+function quando(iso){
+  const d = new Date(iso), hoje = new Date(); const h = d.toTimeString().slice(0,5);
+  const dia = x => x.toDateString();
+  const ontem = new Date(hoje); ontem.setDate(hoje.getDate()-1);
+  if (dia(d)===dia(hoje)) return "Hoje, "+h;
+  if (dia(d)===dia(ontem)) return "Ontem, "+h;
+  return d.toLocaleDateString("pt-BR",{day:"2-digit",month:"short"}).replace(".","");
+}
+const tagsHtml = v => v.tags.map(t=>`<span class="tag ${t==="Sem experiência"?"n":"u"}">${esc(t)}</span>`).join("");
+const icoHtml = (a, cls="ico") => { const [e,bg] = estilo(a); return `<div class="${cls}" style="background:${bg}">${e}</div>`; };
+
+function filtradas(){
+  const q = norm($("q").value).trim(), c = $("cidade").value, a = $("area").value;
+  const tg = chip.startsWith("t:") ? chip.slice(2) : "";
+  return V.filter(v => (!c || v.cidade===c) && (!a || v.area===a) && (!tg || v.tags.includes(tg)) &&
+    (!q || q.split(/\s+/).every(p => norm(v.titulo+" "+v.texto).includes(p))));
+}
+function render(){
+  const lista = filtradas();
+  const filtro = $("q").value || $("cidade").value || $("area").value || chip;
+  $("titulo").textContent = filtro ? "Resultado da busca" : "Vagas recentes";
+  $("info").textContent = `${lista.length} vaga${lista.length===1?"":"s"} encontrada${lista.length===1?"":"s"}`;
+  $("grid").innerHTML = lista.length ? lista.slice(0,limite).map(v=>{
+    const [, , cor] = estilo(v.area);
+    return `<article class="card" data-id="${v.id}" tabindex="0">
+     <div class="ctop">${icoHtml(v.area)}<span class="when">${quando(v.data)}</span></div>
+     <div><h3>${esc(v.titulo)}</h3>${v.tags.length?`<div class="tags" style="margin-top:8px">${tagsHtml(v)}</div>`:""}</div>
+     <div class="meta">
+      <span>${icon("i-pin")}${esc(v.cidade)}</span>
+      <span>${v.email?icon("i-mail")+"Candidatura por e-mail":icon("i-wa")+"Candidatura por WhatsApp"}</span>
+     </div>
+     <div class="cfoot"><span class="area" style="color:${cor}">${esc(v.area)}</span><span class="go">Ver vaga${icon("i-arrow").replace("<svg>",'<svg width="16" height="16">')}</span></div>
+    </article>`;}).join("") : `<div class="empty"><b>Nenhuma vaga encontrada</b>Tente outra palavra ou limpe os filtros.</div>`;
+  $("more").style.display = lista.length > limite ? "block" : "none";
+}
+["q","cidade","area"].forEach(id=>$(id).addEventListener("input",()=>{
+  if(id==="cidade"){ chip=""; marcaChip(document.querySelector(".chip")); }
+  limite=POR_PAGINA; render();
+}));
+$("more").onclick = () => { limite += POR_PAGINA; render(); };
+const abreCard = e => { const c = e.target.closest(".card"); if(c) location.hash = "vaga-"+c.dataset.id; };
+$("grid").onclick = abreCard;
+$("grid").onkeydown = e => { if(e.key==="Enter") abreCard(e); };
+
+function abrir(v){
+  $("mIco").outerHTML = icoHtml(v.area).replace('class="ico"','class="ico" id="mIco"');
+  $("mTitulo").textContent = v.titulo;
+  $("mFacts").innerHTML = `<span>📍 ${esc(v.cidade)}</span><span>🕒 ${esc(quando(v.data))}</span>${v.salario?`<span>💰 ${esc(v.salario)}</span>`:""}`;
+  const [, , cor] = estilo(v.area);
+  $("mTags").innerHTML = `<span class="tag" style="background:${estilo(v.area)[1]};color:${cor}">${esc(v.area)}</span>` + tagsHtml(v);
+  $("mTexto").innerHTML = v.texto.split("\n").map(l => l.trim() ? `<p>${esc(l)}</p>` : `<p class="sp"></p>`).join("").replace(/(<p class="sp"><\/p>)+/g,'<p class="sp"></p>');
+  let acts = "";
+  if (v.email){
+    const assunto = v.assunto || ("Currículo – " + v.titulo);
+    const corpo = `Olá,\n\nTenho interesse na vaga de ${v.titulo} (${v.cidade}) e envio meu currículo em anexo.\n\n${ORIGEM}\n\nAtenciosamente,`;
+    acts += `<a class="a-mail" href="mailto:${v.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}">${icon("i-mail")}Enviar currículo</a>`;
+  }
+  if (v.whatsapp){
+    const msg = `Olá! Vi a vaga de ${v.titulo} (${v.cidade}) no Grupo de Vagas da Jacira Chavare e tenho interesse. Posso enviar meu currículo?`;
+    acts += `<a class="a-wa" target="_blank" rel="noopener" href="https://wa.me/${v.whatsapp}?text=${encodeURIComponent(msg)}">${icon("i-wa")}Chamar no WhatsApp</a>`;
+  }
+  acts += `<button class="a-share" id="share">${icon("i-share")}Compartilhar</button>`;
+  $("mActs").innerHTML = acts;
+  $("share").onclick = async () => {
+    const url = location.href, txt = `Vaga: ${v.titulo} – ${v.cidade}`;
+    if (navigator.share) { try { await navigator.share({title:txt,url}); } catch(e){} }
+    else { window.open("https://wa.me/?text="+encodeURIComponent(txt+"\n"+url), "_blank"); }
+  };
+  document.querySelector(".mb").scrollTop = 0;
+  $("ov").classList.add("open"); document.body.style.overflow="hidden";
+}
+function esconde(){ $("ov").classList.remove("open"); document.body.style.overflow=""; }
+function fechar(){ if(location.hash.startsWith("#vaga-")) history.pushState("", "", location.pathname+location.search); esconde(); }
+$("mX").onclick = fechar;
+$("ov").onclick = e => { if(e.target.id==="ov") fechar(); };
+document.addEventListener("keydown", e => { if(e.key==="Escape") fechar(); });
+function rota(){
+  const m = location.hash.match(/^#vaga-(\d+)$/);
+  const v = m && V.find(x=>x.id==+m[1]);
+  if (v) abrir(v); else esconde();
+}
+window.addEventListener("hashchange", rota);
+render(); rota();
+</script>
+</body>
+</html>
